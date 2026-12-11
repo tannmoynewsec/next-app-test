@@ -1,153 +1,63 @@
-# Next App Test
+# PulseBytte
 
-This project is a Next.js app configured for manual deployment on Hostinger.in. It is not deployed through Vercel.
+PulseBytte is a Micro-SaaS studio building practical AI and automation products for small businesses and entrepreneurs. This repository contains the PulseBytte website, built with Next.js.
 
-## Local development
+## What the site includes
 
-Install dependencies:
+- An overview of PulseBytte, its product portfolio, and services
+- Portfolio sections for AI agents, AI workflows, AI routines, and ontology-driven knowledge maps
+- A consultancy request form and contact information
+- A consultancy payment page with a Razorpay hosted payment button
 
-```bash
-npm install
-```
+## Tech stack
 
-Start the development server:
+- Next.js 16 with the App Router
+- React 19
+- Tailwind CSS
+- Razorpay payment button
 
-```bash
-npm run dev
-```
+## Run locally
 
-Open http://localhost:3000 in your browser.
-
-## Production build
-
-Build the app for production:
-
-```bash
-npm run build
-```
-
-Run the production server locally:
-
-```bash
-npm run start
-```
-
-## Manual deployment on Hostinger.in
-
-Use a Node.js hosting plan on Hostinger.in for this project. This is a Next.js app and should not be deployed as a static site.
-
-### Recommended deployment flow
-
-1. Push the project files to your Hostinger hosting account or upload them using the Hostinger file manager / Git deployment method.
-2. In the project root, install dependencies:
+You need Node.js and npm installed.
 
 ```bash
 npm install
-```
-
-3. Build the app:
-
-```bash
-npm run build
-```
-
-4. Start the app in production mode:
-
-```bash
-npm run start
-```
-
-5. Configure the Hostinger Node.js app or domain settings to point to the project and use the app start command as needed for your hosting configuration.
-
-### Notes
-
-- If your Hostinger plan supports a Node.js app, use the project root as the application folder.
-- Make sure the app is running with the correct Node version supported by this project.
-- Do not use the Vercel deployment flow for this project.
-
-## Useful commands
-
-```bash
 npm run dev
-npm run build
-npm run start
-npm run lint
 ```
 
-## Razorpay payment plan
+Open [http://localhost:3000](http://localhost:3000) to view the site. The consultancy request form submits through Web3Forms and requires an internet connection.
 
-Use the Razorpay dashboard here: [Razorpay Dashboard](https://dashboard.razorpay.com/app/paymentbuttons)
+## Available commands
 
-For this business model, the payment should be treated as a professional consultancy or service invoice, not just a simple product sale.
+```bash
+npm run dev    # Start the development server
+npm run build  # Create a production build
+npm run start  # Serve the production build
+npm run lint   # Run ESLint
+```
 
-### What can be created after payment
+## Deploy
 
-1. Consultancy service payment
-   - A client pays for a consulting service such as website help, business advice, strategy, setup, or support.
-   - After payment, the client receives a confirmation and invoice record.
+This is a Next.js application that requires a Node.js runtime; do not deploy it as a static-only site. For Hostinger, use a plan that supports Node.js applications:
 
-2. Service package sale
-   - Sell a service bundle such as a basic package, premium package, or monthly support plan.
-   - Each payment can be linked to a service description and scope.
+1. Upload or connect the repository to your hosting account.
+2. Install dependencies with `npm install`.
+3. Build the application with `npm run build`.
+4. Configure the application to start with `npm run start` and connect it to your domain.
 
-3. One-time project payment
-   - A client pays for a defined project, milestone, or one-time engagement.
-   - Store the invoice details for tax and accounting records.
+Follow Hostinger's current Node.js hosting instructions for the supported Node.js version and application configuration.
 
-4. Retainer or monthly support plan
-   - Collect recurring payment for ongoing services.
-   - Keep a clear record of service period and payment dates.
+## Project structure
 
-5. Tax-friendly invoice data capture
-   - Capture name, business name, email, phone, GST/Tax ID, invoice number, service description, date, and amount.
-   - This makes it easier for future tax filing and accounting.
+```text
+app/
+  api/          API route handlers
+  consultancy/  Consultancy payment and success pages
+  page.js       Home page
+  layout.js     Root layout and metadata
+public/         Static assets, including the ontology map
+```
 
-### Recommended fields to collect
+## Contact
 
-For each payment, store these details:
-
-- client name
-- company name or business name
-- email address
-- phone number
-- service description
-- payment amount
-- payment date
-- invoice number
-- invoice date
-- GST number or tax ID (if applicable)
-- payment status
-- mode of payment
-- project or package name
-
-### Recommended payment flow
-
-- Create a Razorpay payment button or order.
-- Show a service description and amount clearly.
-- Collect the client details before or after checkout.
-- On successful payment, redirect to a thank-you page.
-- Save payment details to a database or spreadsheet.
-- Send an invoice or service confirmation email.
-- Keep the record available for future tax reporting.
-
-### Example service-based use cases
-
-- Business consultancy fee
-- Website development service payment
-- Digital marketing service fee
-- Technical support plan
-- Branding and setup package
-- Monthly maintenance or retainer contract
-
-### Best practice for future tax purposes
-
-Keep the payment process simple but professional:
-
-- clear service name
-- exact amount
-- invoice number
-- client information
-- payment date and receipt
-- tax-related fields when required
-
-This creates a clean record of business income and makes future tax filing and reporting much easier.
+For consultancy or project inquiries, email [info@pulsebytte.com](mailto:info@pulsebytte.com).
