@@ -1,6 +1,8 @@
-# PulseBytte
+# PulseBytte - AI & Automation Studio
 
-PulseBytte is a Micro-SaaS studio building practical AI and automation products for small businesses and entrepreneurs. This repository contains the PulseBytte website, built with Next.js.
+**Suggested project name:** PulseBytte - AI & Automation Studio
+
+The official website for PulseBytte, a Micro-SaaS studio creating practical AI and automation products for small businesses and entrepreneurs. Built with Next.js and intended for Node.js hosting, including Hostinger plans that support Node.js applications.
 
 ## What the site includes
 
